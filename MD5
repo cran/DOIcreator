@@ -1,0 +1,10 @@
+c05a35a368d60d4396cd926097686cd0 *DESCRIPTION
+e6b3c1c6ffcc7700e91b0109e7aea4a1 *LICENSE
+cb19b0a16a0f90a391ecf4c282ea7e6f *NAMESPACE
+2f031e07ba0af835103f6d0db0a675da *R/add_doi.R
+ece6d1adab86c9df5646cc9b3135dc70 *build/vignette.rds
+f10d8f05a7843ed012159aaebb26e2a9 *inst/doc/DOIcreator-guide.R
+2e5b6800176dc10ab0967a3e9a5da30c *inst/doc/DOIcreator-guide.Rmd
+2242666aea856194d9db52ff46d5c060 *inst/doc/DOIcreator-guide.html
+8a62f92fba646bd6c22f12ac9e8f9e47 *man/add_doi.Rd
+2e5b6800176dc10ab0967a3e9a5da30c *vignettes/DOIcreator-guide.Rmd
